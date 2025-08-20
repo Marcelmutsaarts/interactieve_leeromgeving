@@ -1,0 +1,17 @@
+Test Content voor Elektriciteit
+
+# Elektriciteit Lesmaterial
+
+Elektriciteit is de beweging van elektrische lading door een geleider. 
+
+## Belangrijke concepten:
+- Spanning (Volt)
+- Stroom (Ampère) 
+- Weerstand (Ohm)
+
+## Wet van Ohm:
+U = I × R
+
+Dit betekent dat spanning gelijk is aan stroom maal weerstand.
+
+De leerlingen moeten begrijpen hoe deze concepten met elkaar samenhangen en kunnen toepassen op praktische situaties. 
